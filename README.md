@@ -19,6 +19,7 @@ neural_navigator/
 │   └── training_history.json      # Training metrics
 └── predictions/         # Sample prediction visualizations
 ```
+dataset: https://github.com/omd98/neural_nvaigator_assignment_dataset
 
 ## Installation
 
